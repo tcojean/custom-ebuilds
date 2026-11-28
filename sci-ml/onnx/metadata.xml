@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <!-- Local experimental overlay; maintainer needed. -->
+  <use>
+    <flag name="disable-static-registration">Disable static registration of ONNX operator schemas.</flag>
+  </use>
+</pkgmetadata>

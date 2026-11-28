@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <!-- Local experimental overlay; maintainer needed. -->
+  <use>
+    <flag name="numpy">Enable array-based audio convenience functions (raw streams do not require it).</flag>
+  </use>
+</pkgmetadata>

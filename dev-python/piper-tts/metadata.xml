@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <!-- Local experimental overlay; maintainer needed. -->
+  <use>
+    <flag name="ja">Enable Japanese phonemization with OpenJTalk.</flag>
+    <flag name="alignment">Install ONNX model graph tools for alignment support.</flag>
+    <flag name="http">Install Flask for the optional local HTTP interface.</flag>
+  </use>
+</pkgmetadata>
